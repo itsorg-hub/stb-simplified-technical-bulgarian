@@ -7,7 +7,9 @@
 param(
     [Parameter(Mandatory = $true)][string]$FontDir,
     [string]$OutDir = (Join-Path $PSScriptRoot '..\social'),
-    [string]$Version = 'v0.6',
+    [string]$Version = 'v0.7',
+    [string]$Words = 'над 900',
+    [int]$Areas = 11,
     [string]$Url = 'it-s.org/stb'
 )
 $ErrorActionPreference = 'Stop'
@@ -169,7 +171,7 @@ function Render-Facebook([int]$W, [int]$H, [string]$layout, [string]$file) {
 
     # Числа
     $py = $sy + $subSize * 2.55
-    $null = Draw-Spaced $g '58 правила  ·  над 900 думи  ·  10 области' (F $famMed $statSize) $white $x $py 0.8
+    $null = Draw-Spaced $g ("58 правила  ·  $Words думи  ·  $Areas области") (F $famMed $statSize) $white $x $py 0.8
 
     # Адрес и фирма
     $uy = $H - $m - 74

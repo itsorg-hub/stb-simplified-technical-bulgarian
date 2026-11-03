@@ -1,6 +1,6 @@
 # Пакети по област
 
-**Версия v0.6 (чернова)**
+**Версия v0.7 (чернова)**
 
 Ядрото на речника (`../01` до `../05`) съдържа общи думи. Областите добавят специфични думи и глаголи. Пакетът се включва с параметър при проверка.
 
@@ -16,8 +16,9 @@
 | Автомобили | [automotive.md](automotive.md) | `automotive` |
 | Железопътна техника | [railway.md](railway.md) | `railway` |
 | Мебелно и столарско производство | [furniture.md](furniture.md) | `furniture` |
+| CNC машини | [cnc.md](cnc.md) | `cnc` |
 
-Всички пакети: `-Domain all`. Няколко пакета: `-Domain mechanics,electrical`. Пакетите `lifting`, `automation`, `aviation`, `automotive`, `railway` и `furniture` са създадени по анализ на реални документи (вж. [GAPS-v0.1.md](../GAPS-v0.1.md) , [GAPS-aviation-v0.2.md](../GAPS-aviation-v0.2.md) , [GAPS-maintenance-v0.3.md](../GAPS-maintenance-v0.3.md) , [GAPS-furniture-v0.4.md](../GAPS-furniture-v0.4.md) , [GAPS-furniture-v0.5.md](../GAPS-furniture-v0.5.md) и [GAPS-machines-v0.6.md](../GAPS-machines-v0.6.md)).
+Всички пакети: `-Domain all`. Няколко пакета: `-Domain mechanics,electrical`. Пакетите `lifting`, `automation`, `aviation`, `automotive`, `railway`, `furniture` и `cnc` са създадени по анализ на реални документи (вж. [GAPS-v0.1.md](../GAPS-v0.1.md) , [GAPS-aviation-v0.2.md](../GAPS-aviation-v0.2.md) , [GAPS-maintenance-v0.3.md](../GAPS-maintenance-v0.3.md) , [GAPS-furniture-v0.4.md](../GAPS-furniture-v0.4.md) , [GAPS-furniture-v0.5.md](../GAPS-furniture-v0.5.md) , [GAPS-machines-v0.6.md](../GAPS-machines-v0.6.md) и [GAPS-cnc-v0.7.md](../GAPS-cnc-v0.7.md)).
 
 ## Правила за пакетите
 
