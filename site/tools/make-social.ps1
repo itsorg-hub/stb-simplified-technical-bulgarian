@@ -7,8 +7,8 @@
 param(
     [Parameter(Mandatory = $true)][string]$FontDir,
     [string]$OutDir = (Join-Path $PSScriptRoot '..\social'),
-    [string]$Version = 'v0.7',
-    [string]$Words = 'над 900',
+    [string]$Version = 'v0.8',
+    [string]$Words = 'над 950',
     [int]$Areas = 11,
     [string]$Url = 'it-s.org/stb'
 )
